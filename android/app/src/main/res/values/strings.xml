@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Name -->
+    <string name="app_name">Sohbet Arkadaşım</string>
+
+    <!-- Facebook -->
+    <string name="facebook_app_id">2001128430437760</string>
+    <string name="facebook_client_token">f823efb991e3dc12a5b23e076e015a06</string>
+    <string name="fb_login_protocol_scheme">fb2001128430437760</string>
+
+</resources>
